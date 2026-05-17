@@ -232,6 +232,37 @@ overview {
     }
 }
 
+workspace "main"
+workspace "comms"
+workspace "editor"
+workspace "persistent"
+
+// Some window rules to auto open stuff on the right workspaces :D
+window-rule {
+    match app-id=r#"^com\.github\.th_ch\.youtube_music$"#
+    match app-id=r#"^brave-browser$"#
+    open-on-workspace "primary"
+}
+
+window-rule {
+    // Is there a better way to do this owo
+    // Google Messages for Web
+    match app-id=r#"^brave-hpfldicfbfomlpcikngkocigghgafkph-Default$"#
+    match app-id=r#"^vesktop$"#
+    open-on-workspace "comms"
+}
+
+window-rule {
+    match app-id=r#"^code$"#
+    open-on-workspace "editor"
+}
+
+window-rule {
+    match app-id=r#"^Mullvad VPN$"#
+    match app-id=r#"^Bitwarden$"#
+    open-on-workspace "persistent"
+}
+
 // Add lines like this to spawn processes at startup.
 // Note that running niri as a session supports xdg-desktop-autostart,
 // which may be more convenient to use.
