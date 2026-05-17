@@ -28,7 +28,19 @@
           center = [
             {
               id = "Workspace";
+              
+              characterCount = 1;
+              labelMode = "name";
+
+              emptyColor = "secondary";
+              occupiedColor = "secondary";
+              focusedColor = "primary";
               fontWeight = "semibold";
+              groupedBorderOpacity = 1;
+              hideUnoccupied = true;
+              iconScale = 0.8;
+              pillSize = 0.6;
+              showLabelsOnlyWhenOccupied = true;
             }
             # {
             #   id = "ActiveWindow";
