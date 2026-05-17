@@ -5,21 +5,25 @@
 { config, pkgs, ... }:
 
 {
-  imports =
-    [ # Include the results of the hardware scan.
-      ./hardware-configuration.nix
-      ../../modules/base.nix
-      # ../../modules/plasma.nix
-      ../../modules/niri.nix
-    ];
+  imports = [
+    # Include the results of the hardware scan.
+    ./hardware-configuration.nix
+    ../../modules/base.nix
+    # ../../modules/plasma.nix
+    ../../modules/niri.nix
+  ];
 
-  boot.initrd.luks.devices."luks-baea4c7c-6d01-429d-9ef3-18724a33dc5f".device = "/dev/disk/by-uuid/baea4c7c-6d01-429d-9ef3-18724a33dc5f";
+  boot.initrd.luks.devices."luks-baea4c7c-6d01-429d-9ef3-18724a33dc5f".device =
+    "/dev/disk/by-uuid/baea4c7c-6d01-429d-9ef3-18724a33dc5f";
   networking.hostName = "ryuganhana"; # Define your hostname.
 
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.user = {
     isNormalUser = true;
     description = "";
-    extraGroups = [ "networkmanager" "wheel" ];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+    ];
   };
 }

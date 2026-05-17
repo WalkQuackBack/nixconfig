@@ -1,5 +1,10 @@
-{ pkgs, lib, config, ... }:
-let 
+{
+  pkgs,
+  lib,
+  config,
+  ...
+}:
+let
   theme = ./theme.css;
   electronPreferences = ./preferences.json;
 in
@@ -46,7 +51,7 @@ in
       ];
     };
     plugins = {
-      notifications = {};
+      notifications = { };
       video-toggle = {
         mode = "custom";
         enabled = true;
@@ -55,7 +60,7 @@ in
         align = "left";
       };
       precise-volume = {
-        globalShortcuts = {};
+        globalShortcuts = { };
       };
       discord = {
         enabled = true;

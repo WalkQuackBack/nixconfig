@@ -1,4 +1,9 @@
-{ config, pkgs, stateVersion, ... }:
+{
+  config,
+  pkgs,
+  stateVersion,
+  ...
+}:
 
 {
   imports = [

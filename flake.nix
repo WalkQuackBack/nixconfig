@@ -34,25 +34,28 @@
     nixos-hardware = {
       url = "github:NixOS/nixos-hardware/master";
     };
-    };
+  };
 
   nixConfig = {
     extra-substituters = [ "https://noctalia.cachix.org" ];
-    extra-trusted-public-keys = [ "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4=" ];
+    extra-trusted-public-keys = [
+      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
+    ];
   };
 
-  outputs = inputs@{
-    self,
-    nixpkgs,
-    nixpkgs-stable,
-    home-manager,
-    plasma-manager,
-    niri-flake,
-    noctalia,
-    nixcord,
-    nixos-hardware,
-    ...
-  }:
+  outputs =
+    inputs@{
+      self,
+      nixpkgs,
+      nixpkgs-stable,
+      home-manager,
+      plasma-manager,
+      niri-flake,
+      noctalia,
+      nixcord,
+      nixos-hardware,
+      ...
+    }:
     let
       system = "x86_64-linux";
       stateVersion = "25.11";
@@ -60,7 +63,8 @@
         inherit system;
         config.allowUnfree = true;
       };
-    in {
+    in
+    {
       nixosConfigurations.ryuganhana = nixpkgs.lib.nixosSystem {
         inherit system;
         specialArgs = {
@@ -86,6 +90,6 @@
             };
           }
         ];
+      };
     };
-  };
 }

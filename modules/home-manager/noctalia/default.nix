@@ -288,46 +288,46 @@
         resumeScreenOffCommand = "";
         resumeLockCommand = "";
         resumeSuspendCommand = "";
-        customCommands = [];
+        customCommands = [ ];
       };
     };
     /*
-    colors = {
-      # Google Light
-      mError = "#b3261e";
-      mOnError = "#fff";
-      mOnPrimary = "#fff";
-      mOnSecondary = "#fff";
-      mOnSurface = "#1f1f1f";
-      mOnSurfaceVariant = "#444746";
-      mOnTertiary = "#fff";
-      mOnHover = "#1f1f1f";
-      mOutline = "#747775";
-      mPrimary = "#0b57d0";
-      mSecondary = "#00639b";
-      mShadow = "#000000";
-      mSurface = "#fff";
-      mHover = "#e1e3e1";
-      mSurfaceVariant = "#f0f4f9";
-      mTertiary = "#146c2e";
-      # Google Dark
-      mError = "#f2b8b5";
-      mOnError = "#601410";
-      mOnPrimary = "#062e6f";
-      mOnSecondary = "#035";
-      mOnSurface = "#e3e3e3";
-      mOnSurfaceVariant = "#c4c7c5";
-      mOnTertiary = "#0a3818";
-      mOnHover = "#e3e3e3";
-      mOutline = "#8e918f";
-      mPrimary = "#a8c7fa";
-      mSecondary = "#7fcfff";
-      mShadow = "#000000";
-      mSurface = "#131314";
-      mHover = "#37393b";
-      mSurfaceVariant = "#1e1f20";
-      mTertiary = "#6dd58c";
-    };
+      colors = {
+        # Google Light
+        mError = "#b3261e";
+        mOnError = "#fff";
+        mOnPrimary = "#fff";
+        mOnSecondary = "#fff";
+        mOnSurface = "#1f1f1f";
+        mOnSurfaceVariant = "#444746";
+        mOnTertiary = "#fff";
+        mOnHover = "#1f1f1f";
+        mOutline = "#747775";
+        mPrimary = "#0b57d0";
+        mSecondary = "#00639b";
+        mShadow = "#000000";
+        mSurface = "#fff";
+        mHover = "#e1e3e1";
+        mSurfaceVariant = "#f0f4f9";
+        mTertiary = "#146c2e";
+        # Google Dark
+        mError = "#f2b8b5";
+        mOnError = "#601410";
+        mOnPrimary = "#062e6f";
+        mOnSecondary = "#035";
+        mOnSurface = "#e3e3e3";
+        mOnSurfaceVariant = "#c4c7c5";
+        mOnTertiary = "#0a3818";
+        mOnHover = "#e3e3e3";
+        mOutline = "#8e918f";
+        mPrimary = "#a8c7fa";
+        mSecondary = "#7fcfff";
+        mShadow = "#000000";
+        mSurface = "#131314";
+        mHover = "#37393b";
+        mSurfaceVariant = "#1e1f20";
+        mTertiary = "#6dd58c";
+      };
     */
   };
 }
