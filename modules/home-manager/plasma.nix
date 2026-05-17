@@ -1,5 +1,5 @@
 { pkgs, ... }:
-let 
+let
   wallpaper = ../../assets/oceanfoam.png;
 in
 {
@@ -8,15 +8,15 @@ in
     overrideConfig = true;
 
     workspace = {
-        colorScheme = "Material You dark";
-        cursor = {
-          cursorFeedback = "None";
-          size = 24;
-          theme = "breeze_cursors";
-        };
+      colorScheme = "Material You dark";
+      cursor = {
+        cursorFeedback = "None";
+        size = 24;
+        theme = "breeze_cursors";
+      };
 
-        wallpaper = "${wallpaper}";
-        splashScreen.theme = "None";
+      wallpaper = "${wallpaper}";
+      splashScreen.theme = "None";
     };
 
     # TODO: Natural scrolling for touchpad
@@ -46,35 +46,35 @@ in
     };
 
     fonts = {
-        general = {
-            family = "Inter Variable";
-            pointSize = 12;
-            weight = 400;
-            letterSpacing = 100;
-        };
-        small = {
-            family = "Inter Variable";
-            pointSize = 12;
-            weight = 500;
-            letterSpacing = 100;
-        };
-        toolbar = {
-            family = "Inter Variable";
-            pointSize = 13;
-            weight = 400;
-            letterSpacing = 95;
-        };
-        menu = {
-            family = "Inter Variable";
-            pointSize = 12;
-            weight = 400;
-        };
-        windowTitle = {
-            family = "Inter Variable";
-            pointSize = 12;
-            weight = 400;
-            letterSpacing = 95;
-        };
+      general = {
+        family = "Inter Variable";
+        pointSize = 12;
+        weight = 400;
+        letterSpacing = 100;
+      };
+      small = {
+        family = "Inter Variable";
+        pointSize = 12;
+        weight = 500;
+        letterSpacing = 100;
+      };
+      toolbar = {
+        family = "Inter Variable";
+        pointSize = 13;
+        weight = 400;
+        letterSpacing = 95;
+      };
+      menu = {
+        family = "Inter Variable";
+        pointSize = 12;
+        weight = 400;
+      };
+      windowTitle = {
+        family = "Inter Variable";
+        pointSize = 12;
+        weight = 400;
+        letterSpacing = 95;
+      };
     };
 
     # Roughly inspired by ChromeOS
@@ -190,12 +190,30 @@ in
       };
 
       kwin = {
-        "Walk Through Windows" = ["Alt+Tab" ""];
-        "Walk Through Windows (Reverse)" = ["Alt+Shift+Tab" ""];
-        "Walk Through Windows Alternative" = ["Meta+Tab" ""];
-        "Walk Through Windows Alternative (Reverse)" = ["Meta+Shift+Tab" ""];
-        "Walk Through Windows of Current Application" = ["Meta+`" "Alt+`"];
-        "Walk Through Windows of Current Application (Reverse)" = ["Meta+~" "Alt+~"];
+        "Walk Through Windows" = [
+          "Alt+Tab"
+          ""
+        ];
+        "Walk Through Windows (Reverse)" = [
+          "Alt+Shift+Tab"
+          ""
+        ];
+        "Walk Through Windows Alternative" = [
+          "Meta+Tab"
+          ""
+        ];
+        "Walk Through Windows Alternative (Reverse)" = [
+          "Meta+Shift+Tab"
+          ""
+        ];
+        "Walk Through Windows of Current Application" = [
+          "Meta+`"
+          "Alt+`"
+        ];
+        "Walk Through Windows of Current Application (Reverse)" = [
+          "Meta+~"
+          "Alt+~"
+        ];
         "Walk Through Windows of Current Application Alternative" = [ ];
         "Walk Through Windows of Current Application Alternative (Reverse)" = [ ];
       };

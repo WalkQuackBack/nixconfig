@@ -1,4 +1,5 @@
-{ inputs, ... }: {
+{ inputs, ... }:
+{
   boot = {
     plymouth = {
       enable = true;
