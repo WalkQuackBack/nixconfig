@@ -52,7 +52,7 @@
           {
             name = "libpipewire-module-raop-discover";
             args = {
-              "raop.latency.ms" = 1500;
+              "raop.latency.ms" = 2000;
             };
           }
         ];
