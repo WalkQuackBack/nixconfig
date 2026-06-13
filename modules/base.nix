@@ -63,6 +63,11 @@
   # Allow unfree packages
   nixpkgs.config.allowUnfree = true;
 
+  # BAD BAD NEVER DO AGAIN
+  nixpkgs.config.permittedInsecurePackages = [
+    "electron-39.8.10"
+  ];
+
   # Clean up old things
   nix.gc = {
     automatic = true;
