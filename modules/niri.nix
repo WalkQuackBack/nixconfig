@@ -18,6 +18,7 @@
     alacritty
     nautilus
     xwayland-satellite
+    inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
   ];
 
   xdg.portal = {
