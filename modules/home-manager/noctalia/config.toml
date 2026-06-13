@@ -1,0 +1,134 @@
+[bar.default]
+capsule = true
+center = [ "workspaces" ]
+end = [ "clock", "control-center" ]
+margin_edge = 0
+margin_ends = 0
+padding = 4
+position = "left"
+radius = 0
+scale = 1.25
+shadow = false
+start = [ "launcher" ]
+thickness = 48
+widget_spacing = 4
+
+[desktop_widgets]
+enabled = false
+
+[idle]
+behavior_order = [ "lock", "screen-off" ]
+pre_action_fade_seconds = 5
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = true
+    timeout = 60
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = true
+    timeout = 70
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 0.0
+    box_width = 0.0
+    cx = 640.0
+    cy = 677.0
+    output = "eDP-1"
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_variant"
+        background_opacity = 0.88
+        background_radius = 12.0
+        input_opacity = 1.0
+        input_radius = 6.0
+        show_login_button = true
+
+[notification]
+background_opacity = 0.80000000000000004
+layer = "overlay"
+offset_x = 8
+position = "bottom_left"
+
+[osd]
+offset_x = 8
+position = "bottom_left"
+
+[shell]
+app_icon_color = "on_surface"
+font_family = "Inter Variable"
+settings_show_advanced = true
+show_location = false
+
+    [shell.animation]
+    speed = 2.0
+
+    [shell.panel]
+    control_center_placement = "floating"
+    launcher_compact = true
+    open_near_click_control_center = true
+    session_placement = "centered"
+    wallpaper_placement = "centered"
+
+[system.monitor]
+cpu_poll_seconds = 0
+disk_poll_seconds = 0
+enabled = false
+memory_poll_seconds = 0
+network_poll_seconds = 0
+
+[theme]
+builtin = "Eldritch"
+source = "wallpaper"
+wallpaper_scheme = "m3-tonal-spot"
+
+[wallpaper]
+directory = "/home/user/Pictures/Wallpapers"
+transition = [ "disc" ]
+
+    [wallpaper.default]
+    path = "/home/user/Pictures/Wallpapers/4957.jpg"
+
+    [wallpaper.last]
+    path = "/home/user/Pictures/Wallpapers/4957.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/user/Pictures/Wallpapers/4957.jpg"
+
+[weather]
+enabled = false
+
+[widget.clock]
+capsule = true
+capsule_padding = 10.0
+scale = 0.75
+
+[widget.control-center]
+capsule = true
+capsule_padding = 8.0
+glyph = "adjustments"
+
+[widget.launcher]
+capsule = true
+capsule_padding = 8.0
+glyph = "circle"
+
+[widget.workspaces]
+display = "name"
+empty_color = "outline"
+hide_when_empty = true
+labels_only_when_occupied = true
+occupied_color = "outline"
