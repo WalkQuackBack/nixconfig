@@ -1,6 +1,7 @@
 { ... }:
 let
   theme-touchy = ./touchy.css;
+  theme-touchy-rainfall = ./touchy-rainfall.css;
 in
 {
   programs.nixcord = {
@@ -27,9 +28,10 @@ in
       };
       themes = {
         touchy = "${theme-touchy}";
+        touchy-rainfall = "${theme-touchy-rainfall}";
       };
       enabledThemes = [
-        "touchy.css"
+        "touchy-rainfall.css"
       ];
     };
   };
